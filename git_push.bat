@@ -13,6 +13,6 @@ echo Creating commit with message: %commit_msg%
 git commit -m "%commit_msg%"
 
 echo Pushing to GitHub...
-git push origin master
+git push origin main
 
 echo Done!
